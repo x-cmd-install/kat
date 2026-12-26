@@ -47,12 +47,12 @@ Total: **22,777** lines of code across **126** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 8 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 1 | 36 | 0 | 0 | 24 |
-| 360d | 2025-12-30 | 0 | 68 | 44 | 0 | 0 | 125 |
-| last720d | 2025-01-04 | 49 | 271 | 44 | 19 | 5 | 621 |
+| 30d | 2026-11-26 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 8 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 1 | 36 | 0 | 0 | 24 |
+| 360d | 2025-12-31 | 0 | 67 | 44 | 0 | 0 | 125 |
+| last720d | 2025-01-05 | 49 | 271 | 44 | 19 | 5 | 621 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for kat lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:55:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:58Z._
