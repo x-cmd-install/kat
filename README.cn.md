@@ -47,12 +47,12 @@ x install kat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 7 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 1 | 36 | 0 | 0 | 22 |
-| 360d | 2026-01-04 | 0 | 67 | 44 | 0 | 0 | 124 |
-| last720d | 2025-01-09 | 49 | 271 | 44 | 19 | 5 | 621 |
+| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 7 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 1 | 36 | 0 | 0 | 22 |
+| 360d | 2026-01-05 | 0 | 66 | 44 | 0 | 0 | 124 |
+| last720d | 2025-01-10 | 49 | 271 | 44 | 19 | 5 | 621 |
 
 ## Release 资产
 
@@ -75,6 +75,10 @@ x install kat
 | [kat_Windows_x86_64.tar.gz](https://github.com/MacroPower/kat/releases/download/v0.28.1/kat_Windows_x86_64.tar.gz) | 10.9 MiB | `native/win/x64` |
 | [kat_Windows_x86_64.tar.gz.sbom.json](https://github.com/MacroPower/kat/releases/download/v0.28.1/kat_Windows_x86_64.tar.gz.sbom.json) | 137.4 KiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kat) 上共有 **3** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 kat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kat` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +88,4 @@ kat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:08:56Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:05:45Z._
