@@ -47,12 +47,12 @@ Total: **22,777** lines of code across **126** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 7 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 1 | 36 | 0 | 0 | 22 |
-| 360d | 2026-01-05 | 0 | 66 | 44 | 0 | 0 | 124 |
-| last720d | 2025-01-10 | 49 | 271 | 44 | 19 | 5 | 621 |
+| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 7 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 36 | 0 | 0 | 22 |
+| 360d | 2026-01-06 | 0 | 66 | 44 | 0 | 0 | 124 |
+| last720d | 2025-01-11 | 49 | 271 | 44 | 19 | 5 | 621 |
 
 ## Release assets
 
@@ -75,10 +75,6 @@ Total: **22,777** lines of code across **126** files in the top 5 languages.
 | [kat_Windows_x86_64.tar.gz](https://github.com/MacroPower/kat/releases/download/v0.28.1/kat_Windows_x86_64.tar.gz) | 10.9 MiB | `native/win/x64` |
 | [kat_Windows_x86_64.tar.gz.sbom.json](https://github.com/MacroPower/kat/releases/download/v0.28.1/kat_Windows_x86_64.tar.gz.sbom.json) | 137.4 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/kat). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for kat lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kat` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +84,4 @@ Install metadata for kat lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:05:44Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:54Z._
